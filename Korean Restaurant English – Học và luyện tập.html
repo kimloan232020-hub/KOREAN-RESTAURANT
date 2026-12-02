@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Korean Restaurant English – Học và luyện tập</title>
+<style>
+:root{--bg:#FAF6F0;--card:#fff;--ink:#2A2118;--mut:#6E6254;--line:#E6DCCD;--acc:#B5382B;--accbg:#FBE9E5;--key:#FFF4D6;--keyl:#E8C874;--ok:#2E7D5B;--okbg:#E2F3EA;--hd:#2A2118;--hdt:#FAF6F0;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#17130F;--card:#221C16;--ink:#F2EADF;--mut:#A89A88;--line:#3A3027;--acc:#F08A7C;--accbg:#3B1F1B;--key:#332B15;--keyl:#8A7433;--ok:#6FCF9F;--okbg:#173026;--hd:#0F0C09;--hdt:#F2EADF}}
+:root[data-theme="dark"]{--bg:#17130F;--card:#221C16;--ink:#F2EADF;--mut:#A89A88;--line:#3A3027;--acc:#F08A7C;--accbg:#3B1F1B;--key:#332B15;--keyl:#8A7433;--ok:#6FCF9F;--okbg:#173026;--hd:#0F0C09;--hdt:#F2EADF}
+*{box-sizing:border-box}html{scroll-padding-top:64px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+header{background:var(--hd);color:var(--hdt);padding:30px 20px 22px}
+.w{max-width:780px;margin:0 auto}
+h1{font-size:clamp(26px,6vw,36px);line-height:1.2;margin:0 0 6px}
+header p{margin:0;opacity:.85}
+.bar{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;background:var(--card);border-bottom:1px solid var(--line);padding:8px 20px}
+.bar .w{display:flex;gap:8px;align-items:center}
+.nav{display:flex;gap:6px;overflow-x:auto;white-space:nowrap;flex:1}
+.nav a{color:var(--ink);text-decoration:none;padding:5px 11px;border:1px solid var(--line);border-radius:99px;font-size:14px}
+.nav a:hover{background:var(--accbg)}
+main{padding:8px 20px 60px}
+section{margin-top:34px}
+h2{font-size:23px;margin:0 0 4px}h3{font-size:17px;margin:22px 0 8px;color:var(--acc)}
+.sub{color:var(--mut);margin:0 0 12px;font-size:15px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 16px;margin:10px 0}
+button{font:inherit;cursor:pointer;color:var(--ink)}
+.sp{flex:none;width:34px;height:34px;border-radius:50%;border:1px solid var(--line);background:var(--card)}
+.sp:hover{background:var(--accbg)}
+.btn{padding:7px 14px;border-radius:8px;border:1px solid var(--acc);background:var(--acc);color:#fff;font-weight:600;font-size:14px;white-space:nowrap}
+.btn.alt{background:var(--card);color:var(--acc)}
+.row,.ln{display:flex;align-items:flex-start;gap:10px;padding:8px 0;border-bottom:1px solid var(--line);cursor:pointer}
+.row:last-child,.ln:last-child{border:0}
+.tx{flex:1}.en{font-weight:600}
+.role{flex:none;min-width:66px;font-weight:700;color:var(--acc);font-size:14px;padding-top:2px}
+.vi{display:block;color:var(--mut);font-size:14.5px}
+body.hv .vi:not(.show){display:none}
+.hint{font-size:13px;color:var(--mut)}
+.key{background:var(--key);border:1px solid var(--keyl);border-radius:12px;padding:10px 16px;margin:10px 0}
+.key h4{margin:0 0 6px;font-size:15px}
+.key .it{display:flex;gap:10px;padding:6px 0;border-top:1px dashed var(--keyl)}
+.key .it:first-of-type{border:0}
+code{font:600 14.5px ui-monospace,Menlo,Consolas,monospace;background:var(--card);border:1px solid var(--keyl);border-radius:6px;padding:1px 6px}
+.q{margin:14px 0 4px;font-weight:600}
+.opts{display:grid;gap:6px}
+.opt{text-align:left;padding:9px 12px;border:1px solid var(--line);border-radius:8px;background:var(--card)}
+.opt:hover:not(:disabled){border-color:var(--acc)}
+.opt.ok{background:var(--okbg);border-color:var(--ok)}.opt.no{background:var(--accbg);border-color:var(--acc)}
+.fb{font-size:14px;color:var(--mut);margin-top:4px}
+.score{font-weight:700;color:var(--ok)}
+input[type=text],textarea{width:100%;font:inherit;color:var(--ink);background:var(--card);border:1px solid var(--line);border-radius:8px;padding:8px 10px}
+input.s{width:130px;display:inline-block;padding:3px 8px}
+textarea{min-height:84px}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0;min-height:36px}
+.chip{padding:5px 11px;border:1px solid var(--line);border-radius:99px;background:var(--card)}
+.slot{border-bottom:2px dashed var(--line);min-height:38px;display:flex;flex-wrap:wrap;gap:6px;padding:4px 0}
+.ans{display:none;background:var(--okbg);border-radius:8px;padding:10px 12px;margin-top:8px;font-size:15px}
+.ans.on{display:block}
+label.ck{display:block;font-size:15px}
+@media (prefers-reduced-motion:reduce){*{scroll-behavior:auto!important}}
+</style>
+</head>
+<body class="hv">
+<header><div class="w">
+<h1>Korean Restaurant English</h1>
+<p>Tiếng Anh cho nhân viên nhà hàng Hàn Quốc: học mẫu câu, xem hội thoại, rút cấu trúc, rồi luyện nghe, nói, đọc, viết.</p>
+</div></header>
+<div class="bar"><div class="w">
+<div class="nav"><a href="#vocab">Từ vựng</a><a href="#dialog">Hội thoại</a><a href="#listen">Nghe</a><a href="#vocabex">Luyện từ</a><a href="#read">Đọc</a><a href="#fill">Điền từ</a><a href="#order">Sắp xếp</a><a href="#situ">Tình huống</a><a href="#write">Viết</a><a href="#speak">Nói</a></div>
+<button class="btn alt" id="tg" aria-pressed="false">Hiện dịch</button>
+</div></div>
+<main class="w">
+
+<section id="vocab"><h2>1. Từ vựng và mẫu câu</h2>
+<p class="sub">Bấm loa để nghe. Bấm vào một dòng để hiện/ẩn nghĩa riêng dòng đó, hoặc dùng nút “Hiện dịch” ở trên để hiện tất cả.</p>
+<div id="vlist"></div></section>
+
+<section id="dialog"><h2>2. Hội thoại mẫu</h2>
+<p class="sub">Đọc to theo từng vai. Mỗi bài có khung “Cấu trúc quan trọng” để bạn dùng lại cho nhiều tình huống.</p>
+<div id="dlist"></div></section>
+
+<section id="listen"><h2>3. Luyện nghe</h2>
+<p class="sub">Bấm loa, nghe rồi chọn câu đúng. Nếu máy không phát tiếng, hãy thử trình duyệt khác.</p>
+<div id="ex-listen"></div><p class="score" id="sc-listen"></p></section>
+
+<section id="vocabex"><h2>4. Luyện từ vựng</h2>
+<p class="sub">Chọn nghĩa tiếng Việt đúng.</p>
+<div id="ex-vocab"></div><p class="score" id="sc-vocab"></p></section>
+
+<section id="read"><h2>5. Luyện đọc</h2>
+<p class="sub">Đọc đoạn hội thoại (thử đọc khi chưa hiện dịch) rồi trả lời câu hỏi.</p>
+<div id="passage"></div>
+<div id="ex-read"></div><p class="score" id="sc-read"></p></section>
+
+<section id="fill"><h2>6. Điền từ còn thiếu</h2>
+<p class="sub">Gõ một từ vào chỗ trống.</p>
+<div class="card" id="ex-fill"></div>
+<button class="btn" id="fillchk">Kiểm tra</button> <span class="score" id="sc-fill"></span></section>
+
+<section id="order"><h2>7. Sắp xếp thành câu đúng</h2>
+<p class="sub">Bấm các từ theo thứ tự. Bấm lại từ đã chọn để bỏ ra.</p>
+<div id="ex-order"></div></section>
+
+<section id="situ"><h2>8. Chọn câu trả lời phù hợp</h2>
+<p class="sub">Khách nói gì, nhân viên nên đáp thế nào?</p>
+<div id="ex-situ"></div><p class="score" id="sc-situ"></p></section>
+
+<section id="write"><h2>9. Luyện viết</h2>
+<p class="sub">Tự viết trước, rồi mở đáp án mẫu để so sánh. Có nhiều cách viết đúng.</p>
+<div id="ex-write"></div></section>
+
+<section id="speak"><h2>10. Luyện nói: đóng vai</h2>
+<p class="sub">Làm theo cặp: một người là nhân viên, một người là khách. Tự nói trước, rồi nghe mẫu và tự đánh giá.</p>
+<div id="ex-speak"></div></section>
+
+</main>
+<script>
+const $=id=>document.getElementById(id);
+function say(t){try{speechSynthesis.cancel();const u=new SpeechSynthesisUtterance(t);u.lang="en-US";u.rate=.9;speechSynthesis.speak(u)}catch(e){}}
+const spk=t=>`<button class="sp" aria-label="Nghe" data-say="${t.replace(/"/g,"&quot;")}">🔊</button>`;
+document.addEventListener("click",e=>{
+  const s=e.target.closest("[data-say]");if(s){say(s.dataset.say);return}
+  if(e.target.closest("button,input,textarea,a"))return;
+  const r=e.target.closest(".row,.ln");if(r){const v=r.querySelector(".vi");if(v)v.classList.toggle("show")}
+});
+$("tg").onclick=()=>{const hide=document.body.classList.toggle("hv");$("tg").textContent=hide?"Hiện dịch":"Ẩn dịch";$("tg").setAttribute("aria-pressed",String(!hide));document.querySelectorAll(".vi.show").forEach(x=>x.classList.remove("show"))};
+
+/* Vocabulary */
+const V=[
+["Chào khách và xếp chỗ",[["Welcome to our restaurant.","Chào mừng quý khách đến nhà hàng."],["How many people?","Mình đi bao nhiêu người ạ?"],["Right this way, please.","Mời quý khách đi lối này ạ."],["Please have a seat.","Mời quý khách ngồi ạ."],["Here is the menu.","Đây là thực đơn ạ."],["I’ll be right with you.","Tôi sẽ quay lại phục vụ ngay ạ."]]],
+["Món Hàn Quốc",[["bulgogi / marinated beef","thịt bò ướp"],["pork belly","thịt ba chỉ"],["kimchi stew","canh kimchi"],["spicy rice cakes","bánh gạo cay"],["cold noodles","mì lạnh"],["glass noodles with vegetables","miến trộn rau củ"],["Korean pancake","bánh kếp Hàn Quốc"],["steamed egg","trứng hấp"],["bibimbap","cơm trộn"]]],
+["Món ăn kèm (banchan)",[["side dish","món ăn kèm"],["pickled radish","củ cải muối"],["bean sprouts","giá đỗ"],["seaweed","rong biển"],["fried dumplings","há cảo chiên"],["complimentary","miễn phí (do nhà hàng tặng)"],["Can I have more kimchi?","Cho tôi thêm kimchi được không?"]]],
+["Nhận order",[["Are you ready to order?","Quý khách đã sẵn sàng gọi món chưa ạ?"],["What would you like?","Quý khách dùng gì ạ?"],["Would you like beef or pork?","Quý khách dùng bò hay heo ạ?"],["Anything else?","Quý khách dùng thêm gì không ạ?"],["Would you like some drinks?","Quý khách có dùng đồ uống không ạ?"],["Let me repeat your order.","Để tôi nhắc lại món quý khách gọi."]]],
+["Giới thiệu món và độ cay",[["Is this your first time here?","Quý khách đến lần đầu phải không ạ?"],["I recommend the beef BBQ.","Tôi gợi ý món bò nướng."],["This one is very popular.","Món này rất được ưa chuộng."],["Do you like spicy food?","Quý khách có ăn cay được không ạ?"],["It’s not very spicy.","Món này không cay lắm."],["It’s a little spicy.","Món này hơi cay."],["It’s quite spicy.","Món này khá cay."]]],
+["Phục vụ bàn nướng",[["The grill is ready.","Vỉ nướng đã sẵn sàng."],["Please turn the meat over.","Xin lật thịt lại."],["The meat is cooked.","Thịt đã chín."],["Please be careful. It’s hot.","Xin cẩn thận. Nóng ạ."],["Would you like me to help you?","Quý khách cần tôi giúp không ạ?"],["I’ll change the grill for you.","Tôi sẽ thay vỉ nướng cho quý khách."]]],
+["Chăm sóc khách và xử lý phàn nàn",[["How is everything?","Mọi thứ thế nào ạ?"],["Do you need anything?","Quý khách cần gì thêm không ạ?"],["I’m sorry about that.","Tôi xin lỗi về việc này."],["Let me check with the kitchen.","Để tôi hỏi lại bếp."],["I’ll bring it right away.","Tôi sẽ mang ra ngay ạ."]]],
+["Thanh toán",[["Would you like the bill?","Quý khách muốn thanh toán không ạ?"],["Cash or card?","Tiền mặt hay thẻ ạ?"],["Here is your receipt.","Đây là hóa đơn của quý khách."],["Thank you for coming.","Cảm ơn quý khách đã đến."],["Have a great day!","Chúc quý khách một ngày tốt lành!"]]]
+];
+$("vlist").innerHTML=V.map(([t,r])=>`<h3>${t}</h3><div class="card">`+r.map(([e,v])=>`<div class="row">${spk(e.split(" / ")[0])}<div class="tx"><span class="en">${e}</span><span class="vi">${v}</span></div></div>`).join("")+`</div>`).join("");
+
+/* Dialogues: [title, lines[role,en,vi], key[pattern, meaning, example]] */
+const D=[
+["Xếp chỗ",[["Staff","Hello! Welcome to our restaurant. How many people?","Xin chào! Chào mừng quý khách. Mình đi mấy người ạ?"],["Customer","Four.","Bốn người."],["Staff","A table for four. Right this way, please.","Một bàn bốn người. Mời quý khách đi lối này."],["Customer","Thank you.","Cảm ơn."],["Staff","You’re welcome. Please have a seat.","Không có gì. Mời quý khách ngồi."]],
+ [["Welcome to + nơi chốn","Chào mừng đến…","Welcome to our restaurant."],["A table for + số người","Một bàn cho … người","A table for four."],["Right this way, please.","Mời đi lối này (khi dẫn khách)","Right this way, please."]]],
+["Gọi món",[["Staff","Are you ready to order?","Quý khách đã sẵn sàng gọi món chưa ạ?"],["Customer","Yes. We’d like two portions of beef BBQ.","Rồi. Chúng tôi muốn hai phần bò nướng."],["Staff","Two portions of beef BBQ. Anything else?","Hai phần bò nướng. Quý khách dùng thêm gì không?"],["Customer","One Korean pancake, please.","Cho một bánh kếp Hàn Quốc."],["Staff","Sure. Would you like some drinks?","Vâng. Quý khách có dùng đồ uống không?"],["Customer","Two bottles of water, please.","Cho hai chai nước."],["Staff","Okay. Two beef BBQ, one Korean pancake, and two bottles of water.","Vâng. Hai bò nướng, một bánh kếp và hai chai nước."],["Customer","That’s right.","Đúng rồi."]],
+ [["Are you ready to order?","Quý khách sẵn sàng gọi món chưa?","Are you ready to order?"],["We’d like + số lượng + món","Chúng tôi muốn… (lịch sự)","We’d like two portions of beef BBQ."],["Would you like (some) + danh từ?","Quý khách có muốn… không? (mời, hỏi)","Would you like some drinks?"],["Số lượng + món, please.","Cho tôi… (gọi nhanh)","One Korean pancake, please."],["Lặp lại order rồi hỏi Anything else?","Xác nhận lại để tránh nhầm món","Two beef BBQ. Anything else?"]]],
+["Món quá cay",[["Customer","This is too spicy.","Món này cay quá."],["Staff","I’m sorry about that. Would you like some water?","Tôi xin lỗi. Quý khách có muốn dùng nước không?"],["Customer","Yes, please.","Có, cảm ơn."],["Staff","Of course. I’ll bring it right away.","Dĩ nhiên ạ. Tôi sẽ mang ra ngay."]],
+ [["I’m sorry about that.","Lời xin lỗi chuẩn cho mọi phàn nàn","I’m sorry about that."],["Would you like some + danh từ?","Đề nghị cách giải quyết","Would you like some water?"],["I’ll + động từ + right away.","Hứa làm ngay","I’ll bring it right away."],["too + tính từ","quá … (phàn nàn)","This is too spicy."]]],
+["Gợi ý món cho khách lần đầu",[["Customer","It’s my first time eating Korean food. What do you recommend?","Đây là lần đầu tôi ăn món Hàn. Bạn gợi ý món gì?"],["Staff","I recommend the beef BBQ. It’s very popular.","Tôi gợi ý bò nướng. Món này rất được ưa chuộng."],["Customer","Is it spicy?","Món này có cay không?"],["Staff","No, it’s not very spicy.","Không, món này không cay lắm."],["Customer","Okay. Two portions, please. And one bottle of water.","Được. Cho hai phần. Và một chai nước."],["Staff","Just to let you know, you need to order at least one main dish and one side dish.","Xin báo trước, quý khách cần gọi ít nhất một món chính và một món ăn kèm."],["Customer","I see. What side dish do you recommend?","Tôi hiểu rồi. Bạn gợi ý món ăn kèm nào?"],["Staff","I recommend the Korean pancake.","Tôi gợi ý bánh kếp Hàn Quốc."],["Customer","One Korean pancake, please.","Cho một bánh kếp."]],
+ [["I recommend + món.","Tôi gợi ý…","I recommend the beef BBQ."],["not very / a little / quite + spicy","không cay lắm / hơi cay / khá cay (3 mức độ)","It’s a little spicy."],["Just to let you know, …","Xin báo trước… (nói quy định nhẹ nhàng)","Just to let you know, you need to order at least one main dish."],["at least + số lượng","ít nhất…","at least one main dish and one side dish"]]]
+];
+const dlg=i=>{const [t,l,k]=D[i];return `<h3>${t} ${spk(l.map(x=>x[1]).join(" "))}</h3><div class="card">`+l.map(([w,s,v])=>`<div class="ln"><span class="role">${w}</span><div class="tx"><span class="en">${s}</span><span class="vi">${v}</span></div>${spk(s)}</div>`).join("")+`</div><div class="key"><h4>🔑 Cấu trúc quan trọng</h4>`+k.map(([p,m,e])=>`<div class="it"><div class="tx"><code>${p}</code> <span class="vi" style="display:inline">→ ${m}</span><br><span class="hint">Ví dụ: ${e}</span></div>${spk(e)}</div>`).join("")+`</div>`};
+$("dlist").innerHTML=D.map((_,i)=>dlg(i)).join("");
+$("passage").innerHTML=dlg(3);
+</script>
+<script>
+/* Exercises */
+function mc(id,items,sc,listen){
+  let n=0,done=0;const box=$(id);
+  box.innerHTML=items.map((it,i)=>`<div class="card" data-i="${i}"><div class="q">${i+1}. ${listen?spk(it.s)+" Nghe và chọn câu đúng":it.q}</div><div class="opts">${it.o.map((o,j)=>`<button class="opt" data-j="${j}">${o}</button>`).join("")}</div><div class="fb"></div></div>`).join("");
+  box.onclick=e=>{const b=e.target.closest(".opt");if(!b||b.disabled)return;
+    const c=b.closest(".card"),it=items[c.dataset.i],j=+b.dataset.j;
+    c.querySelectorAll(".opt").forEach(x=>x.disabled=true);
+    c.querySelectorAll(".opt")[it.a].classList.add("ok");
+    if(j===it.a){n++;c.querySelector(".fb").textContent="Chính xác. "+(it.e||"")}else{b.classList.add("no");c.querySelector(".fb").textContent="Chưa đúng. "+(it.e||"")}
+    done++;$(sc).textContent=`Điểm: ${n}/${items.length}`+(done===items.length?" – hoàn thành!":"")};
+}
+mc("ex-listen",[
+{s:"Right this way, please.",o:["Please have a seat.","Right this way, please.","Here is the menu."],a:1},
+{s:"Are you ready to order?",o:["Are you ready to order?","Would you like the bill?","What can I get for you?"],a:0},
+{s:"It’s quite spicy.",o:["It’s not very spicy.","It’s a little spicy.","It’s quite spicy."],a:2,e:"quite spicy = khá cay."},
+{s:"I’ll change the grill for you.",o:["The grill is ready.","I’ll change the grill for you.","Please turn the meat over."],a:1},
+{s:"Cash or card?",o:["Would you like the bill?","Here is your receipt.","Cash or card?"],a:2}
+],"sc-listen",true);
+mc("ex-vocab",[
+{q:"<b>pork belly</b> nghĩa là gì?",o:["thịt bò ướp","thịt ba chỉ","thịt gà"],a:1},
+{q:"<b>complimentary</b> nghĩa là gì?",o:["miễn phí (nhà hàng tặng)","rất cay","đã chín"],a:0,e:"Dùng khi khách hỏi món ăn kèm có tính tiền không."},
+{q:"<b>bean sprouts</b> nghĩa là gì?",o:["rong biển","củ cải muối","giá đỗ"],a:2},
+{q:"<b>Let me repeat your order.</b> nghĩa là gì?",o:["Tôi sẽ thay vỉ nướng.","Để tôi nhắc lại món quý khách gọi.","Mời quý khách ngồi."],a:1},
+{q:"<b>It’s a little spicy.</b> nghĩa là gì?",o:["Hơi cay","Khá cay","Không cay"],a:0}
+],"sc-vocab");
+mc("ex-read",[
+{q:"Why does the customer ask for a recommendation?",o:["It’s their first time eating Korean food.","They don’t like beef.","They want a cheap meal."],a:0},
+{q:"Is the beef BBQ very spicy?",o:["Yes, it is.","No, it isn’t very spicy.","The staff doesn’t say."],a:1},
+{q:"What is the restaurant rule?",o:["Order only drinks.","Order at least one main dish and one side dish.","Order at least two side dishes."],a:1},
+{q:"What side dish does the customer order?",o:["Kimchi","Fried dumplings","Korean pancake"],a:2}
+],"sc-read");
+mc("ex-situ",[
+{q:"Customer: “It’s too spicy!”",o:["That’s right.","I’m sorry. Would you like some water?","Here is your bill."],a:1},
+{q:"Customer: “Can we get a new grill?”",o:["Of course. I’ll change it for you.","It’s quite spicy.","Cash or card?"],a:0},
+{q:"Customer: “Are the side dishes free?”",o:["Two portions, please.","No, thank you.","Yes. The side dishes are complimentary."],a:2},
+{q:"Customer: “The meat isn’t cooked.”",o:["Please have a seat.","I’m sorry. I’ll cook it for you.","Have a great day!"],a:1},
+{q:"Customer: “Can I pay by card?”",o:["Of course.","Anything else?","The grill is ready."],a:0}
+],"sc-situ");
+
+const F=[["Hello! ___ to our restaurant.","welcome"],["A table ___ four. Right this way, please.","for"],["Would you like beef ___ pork?","or"],["Please be ___. The grill is very hot.","careful"],["I’m sorry about that. Let me ___ with the kitchen.","check"],["Thank you for ___.","coming"]];
+$("ex-fill").innerHTML=F.map(([t],i)=>`<p>${i+1}. ${t.replace("___",`<input type="text" class="s" data-i="${i}" autocomplete="off" aria-label="Câu ${i+1}">`)}</p>`).join("");
+$("fillchk").onclick=()=>{let n=0;document.querySelectorAll("#ex-fill input").forEach(x=>{const a=F[x.dataset.i][1],ok=x.value.trim().toLowerCase()===a;if(ok)n++;x.style.borderColor=ok?"var(--ok)":"var(--acc)";x.title=ok?"":"Đáp án: "+a;if(!ok&&!x.value.trim())x.placeholder=a});$("sc-fill").textContent=`Điểm: ${n}/${F.length}`};
+
+const O=["Would you like some drinks?","I’ll change the grill for you.","Let me repeat your order.","You need to order at least one main dish."];
+$("ex-order").innerHTML=O.map((s,i)=>`<div class="card" data-i="${i}"><div class="slot"></div><div class="chips"></div><button class="btn alt chk">Kiểm tra</button> <button class="btn alt rst">Làm lại</button> <span class="fb"></span></div>`).join("");
+document.querySelectorAll("#ex-order .card").forEach(c=>{
+  const s=O[c.dataset.i],w=s.split(" "),sl=c.querySelector(".slot"),ch=c.querySelector(".chips"),fb=c.querySelector(".fb");
+  const sh=w.map((x,k)=>[x,Math.sin(k*7.3+c.dataset.i*3.1)]).sort((a,b)=>a[1]-b[1]).map(x=>x[0]);
+  const mk=()=>{sl.innerHTML="";ch.innerHTML="";fb.textContent="";sh.forEach(x=>{const b=document.createElement("button");b.className="chip";b.textContent=x;b.onclick=()=>{b.parentNode===ch?sl.appendChild(b):ch.appendChild(b)};ch.appendChild(b)})};mk();
+  c.querySelector(".rst").onclick=mk;
+  c.querySelector(".chk").onclick=()=>{const a=[...sl.children].map(x=>x.textContent).join(" ");fb.textContent=a===s?"Chính xác!":"Chưa đúng, thử lại. Gợi ý: câu bắt đầu bằng “"+w[0]+"”.";if(a===s)say(s)}});
+
+const W=[
+["Viết 4 dòng hội thoại: nhân viên chào một nhóm 3 khách, hỏi số người và dẫn khách đến bàn.","Staff: Hello! Welcome to our restaurant. How many people?\nCustomer: Three.\nStaff: A table for three. Right this way, please.\nCustomer: Thank you."],
+["Khách hỏi món ăn kèm có miễn phí không và xin thêm kimchi. Viết hội thoại 4 dòng.","Customer: Are the side dishes free?\nStaff: Yes. The side dishes are complimentary.\nCustomer: Could I have some more kimchi, please?\nStaff: Of course. I’ll bring you some more."],
+["Khách nói món quá mặn. Viết lời đáp của nhân viên (2 đến 3 câu).","Customer: This is too salty.\nStaff: I’m sorry about that. Let me check with the kitchen."]
+];
+$("ex-write").innerHTML=W.map(([q,a],i)=>`<div class="card"><div class="q">${i+1}. ${q}</div><textarea aria-label="Bài viết ${i+1}"></textarea><p><button class="btn alt" data-w="${i}">Xem đáp án mẫu</button></p><div class="ans" id="wa${i}">${a.replace(/\n/g,"<br>")}</div></div>`).join("");
+const S=[
+["Tình huống A: đón khách lần đầu",["Chào khách, hỏi số người (3 người) và dẫn đến bàn.","Khách hỏi nên ăn gì (lần đầu ăn món Hàn). Gợi ý bò nướng và nói không cay lắm.","Nhận order: 2 bò nướng, 1 bánh kếp kimchi, 3 chai nước. Nhắc lại order."],"Staff: Hello! Welcome to our restaurant. How many people? Customer: Three. Staff: A table for three. Right this way, please. Customer: What do you recommend? Staff: I recommend the beef BBQ. It’s very popular. Customer: Is it spicy? Staff: No, it’s not very spicy. Staff: Two beef BBQ, one kimchi pancake, and three bottles of water."],
+["Tình huống B: phục vụ bàn nướng",["Báo vỉ nướng sẵn sàng và nhắc khách cẩn thận vì nóng.","Mang món ra, hỏi thăm khách trong lúc ăn.","Khách xin thêm kimchi và xin thay vỉ nướng. Đáp lại lịch sự."],"Staff: The grill is ready. Please be careful. It’s hot. Staff: Here is your beef BBQ. Please enjoy your meal. Staff: How is everything? Customer: Could I have some more kimchi? Staff: Of course. I’ll bring you some more. Customer: Can we get a new grill? Staff: Of course. I’ll change it for you."],
+["Tình huống C: xử lý sự cố và thanh toán",["Khách nói thịt chưa chín. Xin lỗi và hứa xử lý.","Khách nói chưa nhận được há cảo. Nói bạn sẽ hỏi bếp ngay.","Hỏi khách có muốn thanh toán không, hỏi hình thức, cảm ơn và chào."],"Customer: The meat isn’t cooked. Staff: I’m sorry. I’ll cook it for you. Customer: We haven’t received our dumplings yet. Staff: I’m sorry about that. I’ll check with the kitchen right away. Staff: Would you like the bill? Cash or card? Staff: Thank you for coming. Have a great day!"]
+];
+$("ex-speak").innerHTML=S.map(([t,c,m],i)=>`<div class="card"><div class="q">${t}</div><ol>${c.map(x=>`<li>${x}</li>`).join("")}</ol><p><button class="btn alt" data-w="s${i}">Xem lời thoại mẫu</button> ${spk(m.replace(/Staff: |Customer: /g,""))}</p><div class="ans" id="wa${"s"+i}">${m.replace(/(Staff:|Customer:)/g,"<br><b>$1</b>").replace(/^<br>/,"")}</div><p style="margin:10px 0 2px"><b>Tự đánh giá:</b></p><label class="ck"><input type="checkbox"> Nói rõ ràng, không đọc từng chữ</label><label class="ck"><input type="checkbox"> Dùng đúng mẫu câu lịch sự (please, of course, I’m sorry)</label><label class="ck"><input type="checkbox"> Hoàn thành mọi bước trong tình huống</label></div>`).join("");
+document.addEventListener("click",e=>{const b=e.target.closest("[data-w]");if(b)$("wa"+b.dataset.w).classList.toggle("on")});
+</script>
+</body>
+</html>
